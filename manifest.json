@@ -1,0 +1,83 @@
+{
+  "manifest_version": 3,
+  "name": "DEJA — LinkedIn & X Duplicate Post Filter",
+  "short_name": "DEJA",
+  "version": "1.0.2",
+  "description": "Stop scrolling the same LinkedIn & X posts. DEJA marks duplicates, echoes & spam templates — private, local, free.",
+  "homepage_url": "https://ayaanrustagi.github.io/deja/",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "DEJA — filter duplicate LinkedIn & X posts",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.linkedin.com/*",
+    "https://linkedin.com/*",
+    "https://x.com/*",
+    "https://twitter.com/*",
+    "https://api.openai.com/*"
+  ],
+  "optional_host_permissions": ["https://*/*"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.linkedin.com/*",
+        "https://linkedin.com/*"
+      ],
+      "js": [
+        "lib/fingerprint.js",
+        "lib/similarity.js",
+        "lib/store.js",
+        "lib/ai.js",
+        "content/shared.js",
+        "content/linkedin.js"
+      ],
+      "css": ["content/badges.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": [
+        "lib/fingerprint.js",
+        "lib/similarity.js",
+        "lib/store.js",
+        "lib/ai.js",
+        "content/shared.js",
+        "content/x.js"
+      ],
+      "css": ["content/badges.css"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ],
+  "options_ui": {
+    "page": "options/options.html",
+    "open_in_tab": true
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["assets/SchibstedGrotesk.ttf", "icons/*"],
+      "matches": [
+        "https://www.linkedin.com/*",
+        "https://linkedin.com/*",
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ]
+    }
+  ]
+}
