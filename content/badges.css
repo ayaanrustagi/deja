@@ -1,0 +1,171 @@
+/* DEJA — marks that feel printed, not pasted */
+
+@keyframes deja-in {
+  from {
+    opacity: 0;
+    transform: translateY(-3px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.deja-badge-root {
+  all: initial !important;
+  box-sizing: border-box !important;
+  position: absolute !important;
+  top: 12px !important;
+  right: 12px !important;
+  left: auto !important;
+  z-index: 50 !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  max-width: min(220px, 48%) !important;
+  pointer-events: auto !important;
+  font-family: "Schibsted Grotesk", "Helvetica Neue", Helvetica, Arial,
+    sans-serif !important;
+  -webkit-font-smoothing: antialiased !important;
+  line-height: 1 !important;
+  animation: deja-in 180ms ease-out both !important;
+}
+
+.deja-card-host {
+  position: relative !important;
+  transition: opacity 220ms ease, filter 220ms ease !important;
+}
+
+/* Quiet the recycled post — still readable */
+.deja-card-host[data-deja-flag][data-deja-dim="1"] {
+  opacity: 0.72 !important;
+}
+
+.deja-card-host[data-deja-flag][data-deja-dim="1"]:hover {
+  opacity: 1 !important;
+}
+
+.deja-card-host[data-deja-flag="seen"] {
+  box-shadow: inset 2px 0 0 0 #5c4a38 !important;
+}
+.deja-card-host[data-deja-flag="loop"] {
+  box-shadow: inset 2px 0 0 0 #a65b3a !important;
+}
+.deja-card-host[data-deja-flag="template"] {
+  box-shadow: inset 2px 0 0 0 #7a6a4f !important;
+}
+
+.deja-card-host[data-deja-density="calm"][data-deja-flag][data-deja-dim="1"] {
+  opacity: 0.52 !important;
+}
+.deja-card-host[data-deja-density="loud"][data-deja-flag][data-deja-dim="1"] {
+  opacity: 0.9 !important;
+}
+
+.deja-badge {
+  box-sizing: border-box !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  max-width: 100% !important;
+  padding: 5px 10px 5px 8px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(44, 33, 24, 0.14) !important;
+  background: rgba(247, 241, 232, 0.96) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  color: #2c2118 !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.06em !important;
+  text-transform: lowercase !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  box-shadow: 0 1px 2px rgba(44, 33, 24, 0.06),
+    0 0 0 1px rgba(255, 255, 255, 0.35) inset !important;
+  cursor: default !important;
+}
+
+.deja-badge__dot {
+  width: 5px !important;
+  height: 5px !important;
+  border-radius: 50% !important;
+  flex: 0 0 auto !important;
+  background: #8b5e3c !important;
+  box-shadow: 0 0 0 2px rgba(139, 94, 60, 0.15) !important;
+}
+
+.deja-badge--seen .deja-badge__dot {
+  background: #5c4a38 !important;
+  box-shadow: 0 0 0 2px rgba(92, 74, 56, 0.15) !important;
+}
+.deja-badge--loop .deja-badge__dot {
+  background: #a65b3a !important;
+  box-shadow: 0 0 0 2px rgba(166, 91, 58, 0.18) !important;
+}
+.deja-badge--template .deja-badge__dot {
+  background: #7a6a4f !important;
+  box-shadow: 0 0 0 2px rgba(122, 106, 79, 0.15) !important;
+}
+
+.deja-badge__label {
+  font-weight: 600 !important;
+  color: #2c2118 !important;
+}
+
+.deja-badge__meta {
+  color: #8a7b6a !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.02em !important;
+  max-width: 72px !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+.deja-tip {
+  all: initial !important;
+  box-sizing: border-box !important;
+  position: absolute !important;
+  top: calc(100% + 8px) !important;
+  right: 0 !important;
+  z-index: 60 !important;
+  width: 210px !important;
+  padding: 11px 12px !important;
+  background: #2c2118 !important;
+  color: #f3ece2 !important;
+  border: 1px solid #3f3228 !important;
+  border-radius: 6px !important;
+  font-family: "Schibsted Grotesk", "Helvetica Neue", Helvetica, Arial,
+    sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  line-height: 1.45 !important;
+  letter-spacing: 0.01em !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transform: translateY(4px) !important;
+  transition: opacity 120ms ease, transform 120ms ease !important;
+  box-shadow: 0 8px 24px rgba(44, 33, 24, 0.28) !important;
+}
+
+.deja-badge-root:hover .deja-tip {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: translateY(0) !important;
+}
+
+.deja-tip b {
+  display: block !important;
+  font-weight: 600 !important;
+  font-size: 10px !important;
+  letter-spacing: 0.12em !important;
+  text-transform: uppercase !important;
+  color: #c4a574 !important;
+  margin-bottom: 5px !important;
+}
+
+/* hide chrome on non-feed */
+#deja-hud[data-hidden="1"] {
+  display: none !important;
+}
