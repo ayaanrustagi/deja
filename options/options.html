@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DEJA</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">deja · 1.0</p>
+        <h1>settings</h1>
+        <p class="lede">
+          Local first. Optional AI. Marks that stay quiet until they matter.
+        </p>
+      </header>
+
+      <div class="grid">
+        <section class="card">
+          <h2>memory</h2>
+          <p>
+            Fingerprints only — not full posts. Cap
+            <span id="max-entries">3000</span>. Oldest drop first.
+          </p>
+          <div class="meta" id="memory-meta">—</div>
+          <button type="button" id="btn-clear" class="btn">clear memory</button>
+        </section>
+
+        <section class="card">
+          <h2>marks</h2>
+          <ul class="legend">
+            <li>
+              <span class="swatch swatch--seen"></span>
+              <div>
+                <strong>seen</strong>
+                <span>same post you already scrolled</span>
+              </div>
+            </li>
+            <li>
+              <span class="swatch swatch--loop"></span>
+              <div>
+                <strong>echo</strong>
+                <span>near-duplicate or heavy paraphrase</span>
+              </div>
+            </li>
+            <li>
+              <span class="swatch swatch--template"></span>
+              <div>
+                <strong>pattern</strong>
+                <span>template structure farming the feed</span>
+              </div>
+            </li>
+          </ul>
+        </section>
+
+        <section class="card card--wide">
+          <h2>optional AI</h2>
+          <p>
+            Uses an OpenAI-compatible <em>embeddings</em> API for semantic echoes
+            local hashing misses. Not an AI-writing detector. Off by default.
+          </p>
+          <label class="row-check">
+            <input type="checkbox" id="ai-enabled" />
+            <span>enable semantic matching</span>
+          </label>
+          <label class="field">
+            <span>API key</span>
+            <input type="password" id="api-key" placeholder="sk-…" autocomplete="off" />
+          </label>
+          <label class="field">
+            <span>base URL</span>
+            <input type="text" id="api-base" value="https://api.openai.com/v1" />
+          </label>
+          <label class="field">
+            <span>model</span>
+            <input type="text" id="embed-model" value="text-embedding-3-small" />
+          </label>
+          <div class="btn-row">
+            <button type="button" id="btn-save-ai" class="btn btn--solid">save</button>
+            <button type="button" id="btn-test-ai" class="btn">test</button>
+          </div>
+          <p class="status" id="ai-status"></p>
+        </section>
+
+        <section class="card">
+          <h2>display</h2>
+          <label class="row-check">
+            <input type="checkbox" id="show-hud" />
+            <span>debug chip on page</span>
+          </label>
+          <label class="field">
+            <span>min post length</span>
+            <input type="number" id="min-len" min="20" max="200" step="5" />
+          </label>
+          <button type="button" id="btn-save" class="btn btn--solid">save</button>
+          <p class="status" id="status"></p>
+        </section>
+
+        <section class="card">
+          <h2>privacy</h2>
+          <p>
+            Local mode never leaves the device. AI mode only talks to the base URL
+            you set. No ads. Signals only.
+          </p>
+          <a class="link" href="../privacy.html" target="_blank" rel="noreferrer"
+            >privacy policy</a
+          >
+        </section>
+      </div>
+
+      <footer class="foot">
+        <span>DEJA v1.0.0</span>
+        <span>filter the loop · keep the signal</span>
+      </footer>
+    </div>
+    <script src="../lib/store.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>
