@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DEJA</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- consent -->
+      <section id="view-consent" class="view hidden">
+        <div class="spine" aria-hidden="true"></div>
+        <p class="eyebrow">local · private · quiet</p>
+        <h1 class="logo">DEJA</h1>
+        <p class="lede">
+          Your feed repeats itself. DEJA remembers what you’ve already seen —
+          and marks the loops.
+        </p>
+
+        <div class="rule"></div>
+
+        <ul class="facts">
+          <li>
+            <span class="facts__k">scope</span>
+            <span class="facts__v">LinkedIn &amp; X feeds only</span>
+          </li>
+          <li>
+            <span class="facts__k">store</span>
+            <span class="facts__v">fingerprints on this device</span>
+          </li>
+          <li>
+            <span class="facts__k">claim</span>
+            <span class="facts__v">signals — never “truth” or “AI-written”</span>
+          </li>
+        </ul>
+
+        <button type="button" id="btn-consent" class="btn btn--solid">
+          begin
+        </button>
+        <p class="foot-note">clear memory anytime · offline by default</p>
+      </section>
+
+      <!-- main -->
+      <section id="view-main" class="view hidden">
+        <header class="top">
+          <div>
+            <p class="eyebrow">deja</p>
+            <h1 class="wordmark">feed filter</h1>
+          </div>
+          <label class="switch" title="Enable">
+            <input type="checkbox" id="toggle-enabled" />
+            <span class="switch__ui"></span>
+          </label>
+        </header>
+
+        <div class="ledger">
+          <div class="ledger__cell">
+            <span class="ledger__n" id="stat-memory">0</span>
+            <span class="ledger__l">memory</span>
+          </div>
+          <div class="ledger__cell">
+            <span class="ledger__n" id="stat-session">0</span>
+            <span class="ledger__l">this session</span>
+          </div>
+          <div class="ledger__cell">
+            <span class="ledger__n" id="stat-badges">0</span>
+            <span class="ledger__l">marked</span>
+          </div>
+        </div>
+
+        <div class="strip" id="kind-strip">
+          <span><i id="k-seen">0</i> seen</span>
+          <span><i id="k-loop">0</i> echo</span>
+          <span><i id="k-template">0</i> pattern</span>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <p class="panel__title">surfaces</p>
+          </div>
+          <label class="row">
+            <span>LinkedIn</span>
+            <input type="checkbox" id="site-linkedin" />
+          </label>
+          <label class="row">
+            <span>X</span>
+            <input type="checkbox" id="site-x" />
+          </label>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <p class="panel__title">marks</p>
+          </div>
+          <label class="row">
+            <span>seen</span>
+            <input type="checkbox" id="show-seen" />
+          </label>
+          <label class="row">
+            <span>echo</span>
+            <input type="checkbox" id="show-loop" />
+          </label>
+          <label class="row">
+            <span>pattern</span>
+            <input type="checkbox" id="show-template" />
+          </label>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head">
+            <p class="panel__title">density</p>
+          </div>
+          <div class="seg" id="density-seg">
+            <button type="button" data-d="calm" class="seg__btn">calm</button>
+            <button type="button" data-d="balanced" class="seg__btn">balanced</button>
+            <button type="button" data-d="loud" class="seg__btn">loud</button>
+          </div>
+          <label class="row row--solo">
+            <span>dim marked posts</span>
+            <input type="checkbox" id="dim-posts" />
+          </label>
+        </div>
+
+        <div class="actions">
+          <button type="button" id="btn-clear" class="btn btn--ghost">clear</button>
+          <button type="button" id="btn-options" class="btn btn--ghost">settings</button>
+        </div>
+
+        <p class="hint" id="hint-line"></p>
+        <p class="status" id="status-line"></p>
+        <p class="ver">v1.0.2</p>
+      </section>
+    </div>
+    <script src="../lib/fingerprint.js"></script>
+    <script src="../lib/store.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
