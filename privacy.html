@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DEJA — Privacy</title>
+    <style>
+      @font-face {
+        font-family: "Schibsted Grotesk";
+        src: url("assets/SchibstedGrotesk.ttf") format("truetype");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      body {
+        margin: 0;
+        background: #f0e9de;
+        color: #2c2118;
+        font-family: "Schibsted Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        line-height: 1.55;
+        padding: 48px 24px 80px;
+      }
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+      }
+      h1 {
+        font-size: 48px;
+        letter-spacing: -0.04em;
+        line-height: 1;
+        margin: 0 0 8px;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        font-weight: 600;
+        color: #8b5e3c;
+      }
+      h2 {
+        font-size: 12px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #8b5e3c;
+        margin: 28px 0 8px;
+      }
+      p,
+      li {
+        font-size: 15px;
+        color: #2c2118;
+      }
+      ul {
+        padding-left: 1.2em;
+      }
+      .muted {
+        color: #8a7b6a;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">DEJA</p>
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated: July 2026 · Version 0.1.0</p>
+
+      <h2>What DEJA is</h2>
+      <p>
+        DEJA is a browser extension that marks near-duplicate and previously seen posts
+        on LinkedIn and X using local fingerprints. It is a spam/duplication filter, not
+        a truth engine.
+      </p>
+
+      <h2>Data we handle</h2>
+      <ul>
+        <li>
+          <strong>Visible post text</strong> on LinkedIn and X — read in the page to
+          build fingerprints and show badges.
+        </li>
+        <li>
+          <strong>Fingerprints</strong> (hashes / simhash / template signatures) stored
+          in <code>chrome.storage.local</code> on your device.
+        </li>
+        <li>
+          <strong>Settings</strong> you choose (enabled sites, which marks to show,
+          consent flag).
+        </li>
+        <li>
+          <strong>Local counters</strong> (how many badges were shown) for the popup UI.
+        </li>
+      </ul>
+
+      <h2>What we do not do (local mode)</h2>
+      <ul>
+        <li>We do not send page content to DEJA servers (there are none).</li>
+        <li>We do not sell browsing data or use it for advertising.</li>
+        <li>We do not store full post bodies long-term.</li>
+        <li>We do not access sites other than LinkedIn and X for scanning.</li>
+      </ul>
+
+      <h2>Optional AI mode</h2>
+      <p>
+        If you enable AI in settings and paste an API key, DEJA may send short
+        snippets of post text to the embeddings endpoint you configure (default:
+        OpenAI) to improve near-duplicate detection. The key is stored only in
+        local extension storage. Turn AI off to stay fully offline.
+      </p>
+
+      <h2>Consent</h2>
+      <p>
+        On first launch, DEJA asks you to accept before scanning feeds. You can clear
+        memory from the popup or options page, or remove the extension to delete all
+        stored data.
+      </p>
+
+      <h2>Limited use</h2>
+      <p>
+        User data is used only to provide DEJA’s disclosed feed-filter features
+        (duplicate / previously-seen marks). It is not used for personalized ads or
+        transferred to third parties for advertising.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        For privacy questions, contact the publisher listed on the Chrome Web Store
+        listing for DEJA.
+      </p>
+    </main>
+  </body>
+</html>
