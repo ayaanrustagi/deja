@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="Ziby-jkK6wZeBmDCvlC-Wc3sF0-6bwfgrkicRXNImuY" />
+
+  <!-- Primary SEO -->
+  <title>DEJA — LinkedIn &amp; X Duplicate Post Detector | Chrome Extension</title>
+  <meta name="description" content="Free Chrome extension that detects duplicate LinkedIn and X (Twitter) posts. DEJA marks seen posts, paraphrased echoes, and spam templates — private and local on your device.">
+  <meta name="keywords" content="LinkedIn duplicate posts, X Twitter spam filter, Chrome extension, AI slop detector, engagement bait, near duplicate posts, LinkedIn feed cleaner, Twitter duplicate detector, browser extension privacy, DEJA">
+  <meta name="author" content="DEJA">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="theme-color" content="#2b2928">
+  <meta name="color-scheme" content="light">
+  <meta name="application-name" content="DEJA">
+  <meta name="apple-mobile-web-app-title" content="DEJA">
+  <meta name="format-detection" content="telephone=no">
+
+  <link rel="canonical" href="https://ayaanrustagi.github.io/deja/">
+  <link rel="alternate" hreflang="en" href="https://ayaanrustagi.github.io/deja/">
+  <link rel="alternate" hreflang="x-default" href="https://ayaanrustagi.github.io/deja/">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DEJA">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="DEJA — You've seen this LinkedIn &amp; X post before">
+  <meta property="og:description" content="Free Chrome extension that marks duplicate, paraphrased, and templated posts on LinkedIn and X. Local by default. No account.">
+  <meta property="og:url" content="https://ayaanrustagi.github.io/deja/">
+  <meta property="og:image" content="https://ayaanrustagi.github.io/deja/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DEJA — ambient spam and duplication filter for LinkedIn and X">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DEJA — LinkedIn &amp; X duplicate post filter">
+  <meta name="twitter:description" content="Stop scrolling the same post twice. Free Chrome extension. Local, private, marks seen / echo / pattern.">
+  <meta name="twitter:image" content="https://ayaanrustagi.github.io/deja/og.png">
+  <meta name="twitter:image:alt" content="DEJA Chrome extension preview">
+
+  <!-- Structured data: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DEJA",
+    "alternateName": ["DEJA Chrome Extension", "DEJA feed filter"],
+    "applicationCategory": "BrowserApplication",
+    "applicationSubCategory": "Productivity",
+    "operatingSystem": "Chrome, Chromium, Edge, Brave",
+    "browserRequirements": "Requires Chrome or Chromium-based browser",
+    "softwareVersion": "1.0.2",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    },
+    "description": "Free Chrome extension that detects duplicate and near-duplicate posts on LinkedIn and X (Twitter). Marks previously seen posts, paraphrased echoes, and engagement-template spam using on-device fingerprints. Optional AI embeddings. Privacy-first, no account required.",
+    "url": "https://ayaanrustagi.github.io/deja/",
+    "downloadUrl": "https://github.com/ayaanrustagi/deja",
+    "installUrl": "https://github.com/ayaanrustagi/deja",
+    "screenshot": "https://ayaanrustagi.github.io/deja/og.png",
+    "image": "https://ayaanrustagi.github.io/deja/og.png",
+    "author": {
+      "@type": "Person",
+      "name": "Ayaan Rustagi",
+      "url": "https://github.com/ayaanrustagi"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "DEJA",
+      "url": "https://ayaanrustagi.github.io/deja/"
+    },
+    "featureList": [
+      "Detect duplicate LinkedIn posts",
+      "Detect duplicate X (Twitter) posts",
+      "Near-duplicate and paraphrase matching",
+      "Engagement template and spam pattern detection",
+      "On-device fingerprints — local by default",
+      "Optional bring-your-own-key embeddings",
+      "No account required",
+      "Free Chrome extension"
+    ],
+    "keywords": "LinkedIn spam, duplicate posts, Twitter filter, Chrome extension, AI slop, feed cleaner"
+  }
+  </script>
+
+  <!-- Structured data: WebSite + WebPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "DEJA",
+    "alternateName": "DEJA LinkedIn X Duplicate Filter",
+    "url": "https://ayaanrustagi.github.io/deja/",
+    "description": "Official site for DEJA, the Chrome extension that filters duplicate LinkedIn and X posts.",
+    "inLanguage": "en",
+    "publisher": {
+      "@type": "Organization",
+      "name": "DEJA",
+      "url": "https://ayaanrustagi.github.io/deja/"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "DEJA — LinkedIn & X Duplicate Post Detector",
+    "url": "https://ayaanrustagi.github.io/deja/",
+    "description": "Free Chrome extension that marks duplicate, paraphrased, and templated posts on LinkedIn and X feeds.",
+    "isPartOf": { "@type": "WebSite", "url": "https://ayaanrustagi.github.io/deja/" },
+    "about": {
+      "@type": "Thing",
+      "name": "Social media feed spam and duplicate content"
+    },
+    "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://ayaanrustagi.github.io/deja/og.png"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+
+  <!-- FAQ for rich results -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is DEJA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "DEJA is a free Chrome browser extension that detects duplicate and near-duplicate posts on LinkedIn and X (Twitter). It marks posts you've already seen, paraphrased echoes, and engagement-template spam using local fingerprints on your device."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does DEJA work on LinkedIn and Twitter?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. DEJA runs on LinkedIn feeds and X (Twitter) feeds. It only scans feed-like pages—not your profile sections—and shows quiet marks for seen posts, echoes, and patterns."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is DEJA private?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes by default. Fingerprints stay in chrome.storage.local on your device. There is no DEJA server and no account. Optional AI mode only sends short text snippets to an embeddings API you configure."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is DEJA free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. DEJA is free. The local duplicate filter works offline with no subscription required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does DEJA detect duplicate posts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "DEJA uses a cascade: normalized exact hashes, 64-bit simhash near-duplicate detection, token Jaccard overlap for paraphrases, and structural template matching for engagement-bait patterns. Optional embeddings can improve semantic matching if you add your own API key."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Breadcrumb -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://ayaanrustagi.github.io/deja/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy Policy",
+        "item": "https://ayaanrustagi.github.io/deja/privacy.html"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <button class="menu-btn" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="menuOverlay">[Menu]</button>
+  </header>
+
+  <nav class="menu-overlay" id="menuOverlay" aria-label="Site menu">
+    <button class="close-btn" id="closeBtn">[Close]</button>
+    <a href="#marks">The three marks</a>
+    <a href="#how">How it works</a>
+    <a href="#faq">FAQ</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#install">Get DEJA</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="https://github.com/ayaanrustagi/deja" rel="noopener noreferrer">GitHub</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="top">
+      <svg class="doodle doodle--tl" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M30 8 L30 52 M12 18 L48 42 M48 18 L12 42 M8 30 L52 30"/>
+      </svg>
+      <svg class="doodle doodle--tr" viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M6 44 Q26 8 54 16 Q72 22 70 34"/>
+        <path d="M62 26 L70 34 L58 38"/>
+      </svg>
+      <svg class="doodle doodle--bl" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M10 40 Q18 20 30 30 Q42 40 34 48 Q26 54 22 44 Q18 32 34 24 Q50 16 52 30"/>
+      </svg>
+
+      <div class="hero__lockup hero-reveal">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="4" fill="#f1ede8" stroke="#2b2928" stroke-width="1.4"/>
+          <rect x="5" y="6" width="14" height="3.4" rx="1" fill="#2b2928"/>
+          <rect x="5" y="12" width="14" height="2.6" rx="1" fill="#9a6b42"/>
+        </svg>
+        <span class="name">deja</span>
+      </div>
+
+      <h1 class="serif hero__title hero-reveal">You've seen this <em>post</em> before.</h1>
+      <p class="hero__sub hero-reveal">
+        Free Chrome extension that detects <strong>duplicate LinkedIn posts</strong> and
+        <strong>X (Twitter) spam templates</strong>. DEJA remembers what already scrolled past you —
+        and quietly marks the echoes.
+      </p>
+      <p class="hero__sub hero-reveal" style="margin-top:12px;font-size:0.95em;opacity:0.85;">
+        Local by default · No account · LinkedIn &amp; X feed filter
+      </p>
+      <span class="tag tag--clay hero__scroll hero-reveal">Scroll</span>
+    </section>
+
+    <section class="collage" aria-label="Examples of DEJA marks on social posts">
+      <div class="collage__inner">
+        <figure class="frame collage-item">
+          <div class="mock-post__top">
+            <span class="mock-post__who">M. Alvarez</span>
+            <span class="mark">seen · 3d ago</span>
+          </div>
+          <p class="mock-post__body">I turned down a $500K offer to stay at a startup. Here's why loyalty beats money every time...</p>
+          <figcaption class="frame__caption">Fig. 01 — exact repost on LinkedIn</figcaption>
+        </figure>
+        <figure class="frame collage-item">
+          <div class="mock-post__top">
+            <span class="mock-post__who">R. Okafor</span>
+            <span class="mark mark--echo">echo · 82%</span>
+          </div>
+          <p class="mock-post__body">Unpopular opinion: hustle culture is dead. Here's what actually works in 2026...</p>
+          <figcaption class="frame__caption">Fig. 02 — paraphrased duplicate</figcaption>
+        </figure>
+        <figure class="frame collage-item">
+          <div class="mock-post__top">
+            <span class="mock-post__who">T. Nakamura</span>
+            <span class="mark mark--pattern">pattern · 4×</span>
+          </div>
+          <p class="mock-post__body">I rejected 3 job offers to build my own company. Everyone said I was crazy...</p>
+          <figcaption class="frame__caption">Fig. 03 — engagement template spam</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="statement">
+      <div class="wrap">
+        <span class="tag tag--clay tag--center" style="margin-bottom:30px;">The feed repeats itself</span>
+        <p class="serif statement__text js-words">Every feed is the same three posts wearing different names. DEJA remembers, so you don't have to.</p>
+      </div>
+    </section>
+
+    <section class="ledger" aria-label="Product facts">
+      <div class="wrap">
+        <div class="ledger__grid">
+          <div class="ledger__cell reveal">
+            <span class="ledger__n serif" data-count="64">0</span>
+            <span class="ledger__l">Bits per fingerprint</span>
+          </div>
+          <div class="ledger__cell reveal">
+            <span class="ledger__n serif" data-count="2">0</span>
+            <span class="ledger__l">Minute age gate — no "just now" noise</span>
+          </div>
+          <div class="ledger__cell reveal">
+            <span class="ledger__n serif" data-count="0">0</span>
+            <span class="ledger__l">Servers involved by default</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section" id="marks">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="tag tag--clay">The three marks</span>
+          <h2 class="serif section__title reveal">How DEJA labels LinkedIn &amp; X spam.</h2>
+        </div>
+        <div class="marks__grid">
+          <article class="mark-card reveal">
+            <svg class="doodle doodle--corner" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <path d="M30 10 L30 50 M14 18 L46 42 M46 18 L14 42"/>
+            </svg>
+            <div class="frame">
+              <span class="mark">seen</span>
+              <h3>Same text, local memory</h3>
+              <p>Detects exact or near-exact <strong>duplicate LinkedIn posts</strong> and X posts already in your on-device history.</p>
+            </div>
+          </article>
+          <article class="mark-card reveal">
+            <div class="frame">
+              <span class="mark mark--echo">echo</span>
+              <h3>Near-duplicate, paraphrased</h3>
+              <p>Same idea, reworded. Simhash + token overlap catch paraphrase spam without calling a server.</p>
+            </div>
+          </article>
+          <article class="mark-card reveal">
+            <svg class="doodle doodle--corner" viewBox="0 0 80 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 46 Q30 10 58 20"/>
+              <path d="M50 12 L58 20 L48 26"/>
+            </svg>
+            <div class="frame">
+              <span class="mark mark--pattern">pattern</span>
+              <h3>A template repeating</h3>
+              <p>Flags engagement-bait template families that dominate LinkedIn and X feeds.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="tag tag--clay">How it works</span>
+          <h2 class="serif section__title reveal">A cascade, not a guess.</h2>
+        </div>
+        <div class="how__rows">
+          <div class="how__row reveal">
+            <span class="how__k">[ 01 · Exact ]</span>
+            <div class="how__v">
+              <strong>Normalized hash match.</strong>
+              <span>Links, mentions, and hashtags stripped before comparing — catches straight reposts instantly.</span>
+            </div>
+          </div>
+          <div class="how__row reveal">
+            <span class="how__k">[ 02 · Simhash ]</span>
+            <div class="how__v">
+              <strong>64-bit near-duplicate detection.</strong>
+              <span>Character trigrams and word bigrams, compared by Hamming distance.</span>
+            </div>
+          </div>
+          <div class="how__row reveal">
+            <span class="how__k">[ 03 · Jaccard ]</span>
+            <div class="how__v">
+              <strong>Token overlap, paraphrase-aware.</strong>
+              <span>Catches reworded posts that simhash alone would miss — no AI required.</span>
+            </div>
+          </div>
+          <div class="how__row reveal">
+            <span class="how__k">[ 04 · Template ]</span>
+            <div class="how__v">
+              <strong>Structural skeleton matching.</strong>
+              <span>Opener, closer, length band, and rhythm — flags engagement-bait families.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <!-- FAQ visible for SEO + schema -->
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="tag tag--clay">FAQ</span>
+          <h2 class="serif section__title reveal">Questions people ask about DEJA.</h2>
+        </div>
+        <div class="how__rows">
+          <div class="how__row reveal">
+            <span class="how__k">[ What ]</span>
+            <div class="how__v">
+              <strong>What is DEJA?</strong>
+              <span>A free Chrome extension that filters duplicate and near-duplicate posts on LinkedIn and X. It marks posts you've already seen, paraphrased echoes, and spam templates.</span>
+            </div>
+          </div>
+          <div class="how__row reveal">
+            <span class="how__k">[ Where ]</span>
+            <div class="how__v">
+              <strong>Does it work on LinkedIn and Twitter/X?</strong>
+              <span>Yes. DEJA runs on LinkedIn and X feeds. It ignores profile pages (experience, honors, interests) and focuses on feed posts.</span>
+            </div>
+          </div>
+          <div class="how__row reveal">
+            <span class="how__k">[ Privacy ]</span>
+            <div class="how__v">
+              <strong>Is my browsing data private?</strong>
+              <span>Local mode never leaves your device. No DEJA servers, no account. Optional AI embeddings only if you paste your own API key.</span>
+            </div>
+          </div>
+          <div class="how__row reveal">
+            <span class="how__k">[ Price ]</span>
+            <div class="how__v">
+              <strong>Is DEJA free?</strong>
+              <span>Yes. The core duplicate filter is free and works offline.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="section" id="privacy">
+      <div class="wrap">
+        <div class="section__head">
+          <span class="tag tag--clay">Local by default</span>
+          <h2 class="serif section__title reveal">Your feed history stays on your device.</h2>
+        </div>
+        <div class="wrap--prose">
+          <p class="prose-col reveal">DEJA's free path runs entirely offline — fingerprints are computed and stored in <code>chrome.storage.local</code>, and nothing about what you read ever leaves your browser. Optional AI mode sends short snippets only to an embeddings endpoint <em>you</em> configure. Read the full <a href="privacy.html">privacy policy for the DEJA Chrome extension</a>.</p>
+          <ul class="claim-list reveal">
+            <li>No account, no sign-in</li>
+            <li>No DEJA servers — there are none</li>
+            <li>No selling or sharing browsing data</li>
+            <li>Clear memory anytime from the popup</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <hr class="rule">
+
+    <section class="install" id="install">
+      <div class="wrap">
+        <h2 class="serif reveal">Stop reading the same LinkedIn post <em>twice</em>.</h2>
+        <p class="reveal">Free Chrome extension for LinkedIn &amp; X. Local by default.</p>
+        <a class="btn reveal" href="https://github.com/ayaanrustagi/deja" rel="noopener noreferrer">Get DEJA on GitHub</a>
+        <span class="status-note">[ Load unpacked from the repo · Chrome Web Store link after approval ]</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="privacy.html">[Privacy Policy]</a>
+      <a href="https://github.com/ayaanrustagi/deja" rel="noopener noreferrer">[GitHub]</a>
+      <span>© DEJA. All rights reserved.</span>
+      <span>Chrome extension · LinkedIn · X · Manifest V3</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>
