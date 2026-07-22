@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — DEJA Chrome Extension | LinkedIn &amp; X</title>
+  <meta name="description" content="Privacy policy for DEJA, the free Chrome extension that filters duplicate LinkedIn and X posts. Local-first fingerprints, optional AI embeddings, no tracking servers.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2b2928">
+  <link rel="canonical" href="https://ayaanrustagi.github.io/deja/privacy.html">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Privacy Policy — DEJA">
+  <meta property="og:description" content="How DEJA handles data: local fingerprints by default, optional embeddings only when you enable AI.">
+  <meta property="og:url" content="https://ayaanrustagi.github.io/deja/privacy.html">
+  <meta property="og:image" content="https://ayaanrustagi.github.io/deja/og.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Privacy Policy — DEJA">
+  <meta name="twitter:description" content="Local-first Chrome extension for LinkedIn and X. No DEJA servers.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy — DEJA",
+    "url": "https://ayaanrustagi.github.io/deja/privacy.html",
+    "description": "Privacy policy for the DEJA Chrome extension.",
+    "isPartOf": { "@type": "WebSite", "url": "https://ayaanrustagi.github.io/deja/" },
+    "dateModified": "2026-07-17",
+    "inLanguage": "en"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+  <header class="topbar is-stuck">
+    <button class="menu-btn" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="menuOverlay">[Menu]</button>
+  </header>
+
+  <nav class="menu-overlay" id="menuOverlay" aria-label="Site menu">
+    <button class="close-btn" id="closeBtn">[Close]</button>
+    <a href="index.html#marks">The three marks</a>
+    <a href="index.html#how">How it works</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="index.html#privacy">Privacy</a>
+    <a href="index.html#install">Get DEJA</a>
+    <a href="index.html">Home</a>
+  </nav>
+
+  <main>
+    <section class="page-hero">
+      <span class="tag tag--clay">DEJA</span>
+      <h1 class="serif">Privacy <em>policy</em></h1>
+      <p class="muted">Last updated: July 17, 2026 · Extension version 1.0.2</p>
+    </section>
+
+    <hr class="rule">
+
+    <div class="prose">
+      <div class="wrap--prose">
+        <h2>What DEJA is</h2>
+        <p>DEJA is a free Chrome browser extension that marks near-duplicate and previously seen posts on LinkedIn and X (Twitter) using local fingerprints. It is a spam and duplication filter for social feeds, not a truth engine or AI-content police.</p>
+
+        <h2>Data we handle</h2>
+        <ul>
+          <li><strong>Visible post text</strong> on LinkedIn and X feeds — read in the page to build fingerprints and show badges.</li>
+          <li><strong>Fingerprints</strong> (hashes, simhash, template signatures, optional embeddings) stored in <code>chrome.storage.local</code> on your device.</li>
+          <li><strong>Settings</strong> you choose (sites, marks, density, optional API key).</li>
+          <li><strong>Local counters</strong> for the popup UI (how many posts were remembered or marked).</li>
+        </ul>
+
+        <h2>What we do not do (local mode)</h2>
+        <ul>
+          <li>We do not send page content to DEJA servers (there are none).</li>
+          <li>We do not sell browsing data or use it for advertising.</li>
+          <li>We do not store full post bodies long-term.</li>
+          <li>We do not scan LinkedIn profile sections (experience, honors, interests, etc.) as posts.</li>
+        </ul>
+
+        <h2>Optional AI mode</h2>
+        <p>If you enable AI in settings and paste an API key, DEJA may send short snippets of post text to the embeddings endpoint you configure (default: OpenAI) to improve near-duplicate detection. The key is stored only in local extension storage. Turn AI off to stay fully offline.</p>
+
+        <h2>Consent</h2>
+        <p>On first launch, DEJA asks you to accept before scanning feeds. You can clear memory from the popup or options page, or remove the extension to delete all stored data.</p>
+
+        <h2>Limited use</h2>
+        <p>User data is used only to provide DEJA's disclosed feed-filter features (duplicate / previously-seen marks). It is not used for personalized ads or transferred to third parties for advertising.</p>
+
+        <h2>Contact</h2>
+        <p>Questions: open an issue on <a href="https://github.com/ayaanrustagi/deja">github.com/ayaanrustagi/deja</a> or contact the publisher on the Chrome Web Store listing for DEJA.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a href="index.html">[Back to DEJA]</a>
+      <span>© DEJA. All rights reserved.</span>
+      <span>Chrome · LinkedIn · X</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.umd.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="site.js" defer></script>
+</body>
+</html>
